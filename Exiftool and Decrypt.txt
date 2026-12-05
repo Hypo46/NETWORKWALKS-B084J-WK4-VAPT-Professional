@@ -1,0 +1,126 @@
+                                                                                                                            
+┌──(kali㉿kali)-[~/Desktop/New Folder]
+└─$ ls
+patient_report_1.pdf  patient_report_2.pdf  patient_report_3.pdf  report1_open.pdf  report2_open.pdf
+                                                                                                                            
+┌──(kali㉿kali)-[~/Desktop/New Folder]
+└─$ qpdf --password='!@#$%^&' --decrypt patient_report_3.pdf report3_open.pdf
+
+qpdf --password='password' --decrypt patient_report_2.pdf report2_open.pdf
+
+qpdf --password='123456' --decrypt patient_report_1.pdf report1_open.pdf
+
+                                                                                                                            
+┌──(kali㉿kali)-[~/Desktop/New Folder]
+└─$ qpdf --password='!@#$%^&' --decrypt patient_report_3.pdf report3_open.pdf
+
+qpdf --password='password' --decrypt patient_report_2.pdf report2_open.pdf
+
+qpdf --password='123456' --decrypt patient_report_1.pdf report1_open.pdf
+
+                                                                                                                            
+┌──(kali㉿kali)-[~/Desktop/New Folder]
+└─$ ls
+patient_report_1.pdf  patient_report_2.pdf  patient_report_3.pdf  report1_open.pdf  report2_open.pdf  report3_open.pdf
+                                                                                                                            
+┌──(kali㉿kali)-[~/Desktop/New Folder]
+└─$ qpdf report1_open.pdf                                                    
+
+qpdf: an output file name is required; use - for standard output
+
+For help:
+  qpdf --help=usage       usage information
+  qpdf --help=topic       help on a topic
+  qpdf --help=--option    help on an option
+  qpdf --help             general help and a topic list
+
+                                                                                                                            
+┌──(kali㉿kali)-[~/Desktop/New Folder]
+└─$ exiftool report3_open.pdf
+ExifTool Version Number         : 13.55
+File Name                       : report3_open.pdf
+Directory                       : .
+File Size                       : 2.9 kB
+File Modification Date/Time     : 2026:12:05 07:14:20+04:00
+File Access Date/Time           : 2026:12:05 07:14:43+04:00
+File Inode Change Date/Time     : 2026:12:05 07:14:20+04:00
+File Permissions                : -rw-rw-r--
+File Type                       : PDF
+File Type Extension             : pdf
+MIME Type                       : application/pdf
+PDF Version                     : 1.4
+Linearized                      : No
+Author                          : j.malik
+Comments                        : DB backup moved to /old before site migration, do not delete
+Creator                         : Mediroza CMS 1.4.2
+Keywords                        : pathology, patient report
+Producer                        : Mediroza Lab Reporting Module
+Subject                         : Full Blood Count
+Title                           : Pathology Report - E. Thompson
+Page Count                      : 1
+                                                                                                                            
+┌──(kali㉿kali)-[~/Desktop/New Folder]
+└─$ exiftool report1_open.pdf
+ExifTool Version Number         : 13.55
+File Name                       : report1_open.pdf
+Directory                       : .
+File Size                       : 2.8 kB
+File Modification Date/Time     : 2026:12:05 07:14:20+04:00
+File Access Date/Time           : 2026:12:05 07:14:43+04:00
+File Inode Change Date/Time     : 2026:12:05 07:14:20+04:00
+File Permissions                : -rw-rw-r--
+File Type                       : PDF
+File Type Extension             : pdf
+MIME Type                       : application/pdf
+PDF Version                     : 1.4
+Linearized                      : No
+Author                          : Mediroza Diagnostics Lab
+Creator                         : Mediroza CMS 1.4.2
+Keywords                        : pathology, fbc, patient report
+Producer                        : Mediroza Lab Reporting Module
+Subject                         : Full Blood Count
+Title                           : Pathology Report - S. Dlamini
+Page Count                      : 1
+                                                                                                                            
+┌──(kali㉿kali)-[~/Desktop/New Folder]
+└─$ exiftool report2_open.pdf
+ExifTool Version Number         : 13.55
+File Name                       : report2_open.pdf
+Directory                       : .
+File Size                       : 2.8 kB
+File Modification Date/Time     : 2026:12:05 07:14:20+04:00
+File Access Date/Time           : 2026:12:05 07:14:34+04:00
+File Inode Change Date/Time     : 2026:12:05 07:14:20+04:00
+File Permissions                : -rw-rw-r--
+File Type                       : PDF
+File Type Extension             : pdf
+MIME Type                       : application/pdf
+PDF Version                     : 1.4
+Linearized                      : No
+Author                          : Mediroza Diagnostics Lab
+Creator                         : Mediroza CMS 1.4.2
+Keywords                        : pathology, lipids, patient report
+Producer                        : Mediroza Lab Reporting Module
+Subject                         : Lipid Profile
+Title                           : Pathology Report - P. Reddy
+Page Count                      : 1
+                                                                                                                            
+┌──(kali㉿kali)-[~/Desktop/New Folder]
+└─$ exiftool patient_report_3.pdf
+ExifTool Version Number         : 13.55
+File Name                       : patient_report_3.pdf
+Directory                       : .
+File Size                       : 3.7 kB
+File Modification Date/Time     : 2026:12:05 03:22:46+04:00
+File Access Date/Time           : 2026:12:05 03:38:01+04:00
+File Inode Change Date/Time     : 2026:12:05 03:38:01+04:00
+File Permissions                : -rw-------
+File Type                       : PDF
+File Type Extension             : pdf
+MIME Type                       : application/pdf
+PDF Version                     : 1.4
+Linearized                      : No
+Encryption                      : Standard V2.3 (128-bit)
+User Access                     : Print, Modify, Copy, Annotate, Fill forms, Extract, Assemble, Print high-res
+Warning                         : Document is password protected (use Password option)
+        
